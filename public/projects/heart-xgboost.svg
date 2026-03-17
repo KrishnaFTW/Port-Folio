@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="875" viewBox="0 0 1400 875">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#09090b"/>
+      <stop offset="1" stop-color="#1f2937"/>
+    </linearGradient>
+    <linearGradient id="pulse" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ef4444" stop-opacity="0.1"/>
+      <stop offset="0.5" stop-color="#ef4444" stop-opacity="0.65"/>
+      <stop offset="1" stop-color="#ef4444" stop-opacity="0.1"/>
+    </linearGradient>
+  </defs>
+  <rect width="1400" height="875" rx="64" fill="url(#bg)"/>
+  <circle cx="390" cy="430" r="300" fill="#ef4444" opacity="0.12"/>
+  <circle cx="1060" cy="360" r="260" fill="#8b5cf6" opacity="0.16"/>
+  <path d="M150 520h220l55-90 70 180 80-250 85 160h610" fill="none" stroke="url(#pulse)" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+  <g font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial" fill="#fff">
+    <text x="70" y="120" font-size="34" opacity="0.9">Heart Disease Prediction (XGBoost)</text>
+    <text x="70" y="160" font-size="18" opacity="0.65">Placeholder image  replace later</text>
+  </g>
+</svg>
+
