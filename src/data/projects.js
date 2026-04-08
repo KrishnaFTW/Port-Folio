@@ -49,5 +49,32 @@ export const projects = [
     githubUrl: 'https://github.com/',
     liveUrl: 'https://example.com/',
   },
+  {
+  id: 'unique-project-id',
+  title: 'News Search Api',
+  image: '/projects/your-image.svg', // or .jpg/.png/.webp in public/projects
+  description: 'Short project description...',
+  tech: ['JavaScript', 'Node.js'],
+  githubUrl: 'https://github.com/your-repo',
+  liveUrl: 'https://your-live-demo.com',
+},
+{
+  id: 'unique-project-id',
+  title: 'Kulswamini Fitness Club',
+  image: '/projects/your-image.svg', // or .jpg/.png/.webp in public/projects
+  description: 'Short project description...',
+  tech: ['JavaScript', 'HTML','CSS'],
+  githubUrl: 'https://github.com/your-repo',
+  liveUrl: 'https://your-live-demo.com',
+},
+{
+  id: 'unique-project-id',
+  title: 'Automatic Indicator System For Bicycles',
+  image: '/projects/your-image.svg', // or .jpg/.png/.webp in public/projects
+  description: 'Short project description...',
+  tech: ['NodeMCU', 'Arduino',],
+  githubUrl: 'https://github.com/your-repo',
+  liveUrl: 'https://your-live-demo.com',
+}
 ]
 
