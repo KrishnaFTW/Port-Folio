@@ -1,16 +1,98 @@
-# React + Vite
+# Krishna Ranode Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Modern, responsive portfolio built with:
 
-Currently, two official plugins are available:
+- React.js
+- Tailwind CSS
+- Framer Motion
+- React Router
+- EmailJS
+- Dark-first UI with light mode toggle
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Run locally
 
-## React Compiler
+```bash
+npm install
+npm run dev
+```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Production build:
 
-## Expanding the ESLint configuration
+```bash
+npm run build
+npm run preview
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Environment variables
+
+1. Copy `.env.example` to `.env`
+2. Fill your values:
+
+```env
+VITE_EMAILJS_SERVICE_ID=
+VITE_EMAILJS_TEMPLATE_ID=
+VITE_EMAILJS_PUBLIC_KEY=
+VITE_GITHUB_USERNAME=
+```
+
+## EmailJS setup
+
+1. Create service/template in EmailJS dashboard.
+2. Update `.env` values.
+3. Ensure template fields match form keys:
+   - `name`
+   - `email`
+   - `message`
+
+## GitHub integration
+
+- `src/sections/GithubSection.jsx` fetches repos from:
+  - `https://api.github.com/users/${VITE_GITHUB_USERNAME}/repos?sort=updated&per_page=6`
+- Displays repo cards with stars and forks.
+
+## Content editing guide
+
+- Projects: `src/data/projects.js`
+- Certifications: `src/data/certifications.js`
+- Timeline: `src/data/timeline.js`
+- Testimonials: `src/data/testimonials.js`
+- Blog cards: `src/data/blog.js`
+
+Assets:
+
+- Profile image: `public/profile-placeholder.svg` (replace with your own, e.g. `public/profile.jpg`)
+- Project images: `public/projects/*`
+- Certificate badges: `public/certs/*`
+- Resume PDF: `public/resume.pdf`
+
+## Deployment
+
+### Netlify
+
+1. Connect repository.
+2. Build command: `npm run build`
+3. Publish directory: `dist`
+4. Add environment variables from `.env`.
+
+### Vercel
+
+1. Import repository.
+2. Framework preset: `Vite`
+3. Build command: `npm run build`
+4. Output directory: `dist`
+5. Add environment variables from `.env`.
+
+## New sections/features included
+
+- Hero, About, Skills (animated bars), Projects preview
+- Certifications with animated cards
+- Resume section with preview modal
+- Timeline (education/experience/achievements)
+- Stats counters
+- Testimonials slider
+- Blog/article placeholders
+- Improved GitHub section with skeleton loading
+- Contact form with EmailJS
+- Sticky blurred navbar + scroll-spy section highlights
+- Back-to-top button
+- Route/page transitions

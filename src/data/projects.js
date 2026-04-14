@@ -50,31 +50,33 @@ export const projects = [
     liveUrl: 'https://example.com/',
   },
   {
-  id: 'unique-project-id',
-  title: 'News Search Api',
-  image: '/projects/your-image.svg', // or .jpg/.png/.webp in public/projects
-  description: 'Short project description...',
-  tech: ['JavaScript', 'Node.js'],
-  githubUrl: 'https://github.com/your-repo',
-  liveUrl: 'https://your-live-demo.com',
-},
-{
-  id: 'unique-project-id',
-  title: 'Kulswamini Fitness Club',
-  image: '/projects/your-image.svg', // or .jpg/.png/.webp in public/projects
-  description: 'Short project description...',
-  tech: ['JavaScript', 'HTML','CSS'],
-  githubUrl: 'https://github.com/your-repo',
-  liveUrl: 'https://your-live-demo.com',
-},
-{
-  id: 'unique-project-id',
-  title: 'Automatic Indicator System For Bicycles',
-  image: '/projects/your-image.svg', // or .jpg/.png/.webp in public/projects
-  description: 'Short project description...',
-  tech: ['NodeMCU', 'Arduino',],
-  githubUrl: 'https://github.com/your-repo',
-  liveUrl: 'https://your-live-demo.com',
-}
+    id: 'news-search-api',
+    title: 'News Search API',
+    image: '/projects/placeholder.svg',
+    description: 'Fetches and filters latest news through a clean API interface.',
+    tech: ['JavaScript', 'Node.js'],
+    githubUrl: 'https://github.com/your-repo',
+    liveUrl: 'https://your-live-demo.com',
+  },
+  {
+    id: 'kulswamini-fitness-club',
+    title: 'Kulswamini Fitness Club',
+    image: '/projects/placeholder.svg',
+    description:
+      'Modern gym website with responsive pages and clear call-to-actions.',
+    tech: ['JavaScript', 'HTML', 'CSS'],
+    githubUrl: 'https://github.com/your-repo',
+    liveUrl: 'https://your-live-demo.com',
+  },
+  {
+    id: 'automatic-indicator-system-bicycles',
+    title: 'Automatic Indicator System For Bicycles',
+    image: '/projects/placeholder.svg',
+    description:
+      'Hardware-based smart indication system to improve cyclist road safety.',
+    tech: ['NodeMCU', 'Arduino'],
+    githubUrl: 'https://github.com/your-repo',
+    liveUrl: 'https://your-live-demo.com',
+  },
 ]
 

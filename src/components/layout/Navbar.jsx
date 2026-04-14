@@ -1,9 +1,14 @@
+import { useEffect, useState } from 'react'
 import { NavLink, useLocation } from 'react-router-dom'
 import ThemeToggle from '../ui/ThemeToggle.jsx'
 
 const nav = [
-  { to: '/', label: 'Home' },
-  { to: '/projects', label: 'Projects' },
+  { to: '/#home', label: 'Home', section: 'home' },
+  { to: '/#about', label: 'About', section: 'about' },
+  { to: '/#skills', label: 'Skills', section: 'skills' },
+  { to: '/#projects', label: 'Projects', section: 'projects' },
+  { to: '/#certifications', label: 'Certifications', section: 'certifications' },
+  { to: '/projects', label: 'All Projects' },
   { to: '/#contact', label: 'Contact' },
 ]
 
@@ -15,6 +20,36 @@ function isHashLinkActive(location, to) {
 
 export default function Navbar() {
   const location = useLocation()
+  const [activeSection, setActiveSection] = useState('home')
+
+  useEffect(() => {
+    if (location.pathname !== '/') return
+
+    const ids = [
+      'home',
+      'about',
+      'skills',
+      'projects',
+      'certifications',
+      'contact',
+    ]
+    const sections = ids
+      .map((id) => document.getElementById(id))
+      .filter(Boolean)
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        const visible = entries
+          .filter((entry) => entry.isIntersecting)
+          .sort((a, b) => b.intersectionRatio - a.intersectionRatio)
+        if (visible[0]?.target?.id) setActiveSection(visible[0].target.id)
+      },
+      { rootMargin: '-35% 0px -55% 0px', threshold: [0.2, 0.5, 0.8] },
+    )
+
+    sections.forEach((s) => observer.observe(s))
+    return () => observer.disconnect()
+  }, [location.pathname])
 
   return (
     <header className="sticky top-0 z-50 border-b border-white/10 bg-zinc-950/70 backdrop-blur supports-[backdrop-filter]:bg-zinc-950/50">
@@ -36,7 +71,11 @@ export default function Navbar() {
               to={item.to}
               className={({ isActive }) => {
                 const active =
-                  isActive || isHashLinkActive(location, item.to) ? true : false
+                  isActive ||
+                  isHashLinkActive(location, item.to) ||
+                  (location.pathname === '/' && item.section === activeSection)
+                    ? true
+                    : false
                 return [
                   'rounded-xl px-3 py-2 text-sm transition',
                   active ? 'bg-white/10 text-white' : 'text-zinc-300 hover:bg-white/5 hover:text-white',

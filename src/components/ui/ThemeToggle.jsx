@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
+import { motion } from 'framer-motion'
 
 function getInitialTheme() {
   const stored = localStorage.getItem('theme')
@@ -23,7 +24,15 @@ export default function ThemeToggle() {
       aria-label={theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'}
       onClick={() => setTheme((t) => (t === 'dark' ? 'light' : 'dark'))}
     >
-      <span className="text-base">{theme === 'dark' ? '☾' : '☀'}</span>
+      <motion.span
+        key={theme}
+        initial={{ rotate: -45, scale: 0.7, opacity: 0 }}
+        animate={{ rotate: 0, scale: 1, opacity: 1 }}
+        transition={{ duration: 0.2 }}
+        className="text-base"
+      >
+        {theme === 'dark' ? '☾' : '☀'}
+      </motion.span>
     </button>
   )
 }

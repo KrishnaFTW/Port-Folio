@@ -8,7 +8,7 @@ const fadeUp = {
 
 export default function Hero() {
   return (
-    <section className="relative">
+    <section id="home" className="relative scroll-mt-24">
       <div className="grid items-center gap-10 lg:grid-cols-12">
         <motion.div
           className="lg:col-span-7"

@@ -1,6 +1,8 @@
 import { Outlet } from 'react-router-dom'
 import Navbar from './Navbar.jsx'
 import Footer from './Footer.jsx'
+import BackToTop from '../ui/BackToTop.jsx'
+import PageTransition from '../ui/PageTransition.jsx'
 
 export default function Layout() {
   return (
@@ -12,9 +14,12 @@ export default function Layout() {
 
       <Navbar />
       <main className="container-page py-10 sm:py-14">
-        <Outlet />
+        <PageTransition>
+          <Outlet />
+        </PageTransition>
       </main>
       <Footer />
+      <BackToTop />
     </div>
   )
 }
