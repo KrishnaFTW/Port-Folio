@@ -10,7 +10,7 @@ export default function ProjectsPage() {
             Projects
           </h1>
           <p className="mt-1 text-sm text-zinc-400">
-            Full project section is being built next.
+            
           </p>
         </div>
         <Link className="btn btn-ghost" to="/">
@@ -58,7 +58,7 @@ export default function ProjectsPage() {
                   target="_blank"
                   rel="noreferrer"
                 >
-                  Live Demo
+                  Click 
                 </a>
               </div>
             </div>

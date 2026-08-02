@@ -1,5 +1,6 @@
 import Section from '../components/ui/Section.jsx'
 
+
 export default function About() {
   return (
     <Section

@@ -6,7 +6,7 @@ const nav = [
   { to: '/#home', label: 'Home', section: 'home' },
   { to: '/#about', label: 'About', section: 'about' },
   { to: '/#skills', label: 'Skills', section: 'skills' },
-  { to: '/#projects', label: 'Projects', section: 'projects' },
+  { to: '/projects', label: 'Projects', section: 'projects' },
   { to: '/#certifications', label: 'Certifications', section: 'certifications' },
   { to: '/projects', label: 'All Projects' },
   { to: '/#contact', label: 'Contact' },

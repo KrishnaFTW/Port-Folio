@@ -67,8 +67,8 @@ export default function Hero() {
             <div className="relative">
               <div className="aspect-square w-full overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-br from-zinc-900 to-zinc-950">
                 <img
-                  src="/profile-placeholder.svg"
-                  alt="Krishna Ranode"
+                  src="/profile-photo.jpeg"
+                  alt="Krishna Ranode" fill
                   className="h-full w-full object-cover"
                   loading="lazy"
                 />
